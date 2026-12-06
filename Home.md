@@ -8,3 +8,8 @@ Welcome to the KeyboardMouseRecognition wiki!
 | Marvin Bakar | m-bakar-0 | Scribe, Software Dev | **Sprint 1 Planning Presentation:** Use of Generative AI<br>**Sprint 1:** SequenceStore<br>**Sprint 2:** SequenceLearner, Final Documentation |
 | Nick Nielsen | Wevday1 | Architect, Scribe | **Sprint 1 Planning Presentation:** Define roles/responsibilities slide<br>**Sprint 1:** Action, Sequence, InputTracker<br>**Sprint 2:** Incorporated time delay into Action/Sequence/InputTracker, implemented WindowInfo for Action |
 | Ginnie Walton | GWalton2004 | Software Dev, Quality Assurance | **Sprint 1 Planning Presentation:** Talk about the requirements/functionalities<br>**Sprint 1:** PatternDetector<br>**Sprint 2:** SuggestionEngine, Final Documentation |
+
+# **How we used Generative AI:**
+Also, describe how your team used Generative AI for the project development: 
+Our team used generative AI for minor planning and quality assurance purposes. AI primarily helped identify small changes that needed to be made across different scripts and assisted with planning certain aspects of the project during the initial development stages.
+
