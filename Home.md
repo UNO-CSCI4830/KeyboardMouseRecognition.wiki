@@ -1,5 +1,7 @@
 Welcome to the KeyboardMouseRecognition wiki!
 
+# **Group Members:**
+
 | Contributor | GitHub Username | Roles | Contributions |
 | --- | --- | --- | --- |
 | Colin Correz | Colphon | Leader, Software Dev | **Sprint 1 Planning Presentation:** Vision slide<br>**Sprint 1:** Main, ReplayEngine<br>**Sprint 2:** Main, Controller, SequenceStore & schema.sql |
