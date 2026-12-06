@@ -1,3 +1,11 @@
+Each requirement is written as a user story: As a [user role], I want to [goal], so I can [reason].
+
+Priority comes from the SRS (1 = highest, 3 = lowest).
+Story points estimate effort on a 1–8 scale (1 = trivial, 8 = very large).
+Sprint shows where the work was planned, based on our sprint plans.
+
+***
+
 | ID | User Story | Priority | Points | Sprint | Status |
 | --- | --- | --- | --- | --- | --- |
 | FR1 | As a user, I want my keyboard and mouse inputs recorded during work sessions, so the system can learn which tasks I repeat. | 1 | 5 | 1 | |
