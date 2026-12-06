@@ -1,5 +1,7 @@
-# **Sprint 1:**
+# Sprint Plans:
+## Sprint 1:
 **Due: Oct 26, 2026**
+
 The agenda for Sprint 1 is to create a working end-to-end prototype capable of: 
 
 - Recording actions 
@@ -24,7 +26,6 @@ The agenda for Sprint 1 is to create a working end-to-end prototype capable of:
 | NotifPopup | Displays automation suggestions and collects approve/dismiss responses. |
 | ReplayEngine | Executes the remaining actions of an approved sequence. |
 
-## **Who's Responsible for what in Sprint 1:**
 | File | Group Member |
 | --- | --- |
 | Main | Colin |
@@ -38,13 +39,13 @@ The agenda for Sprint 1 is to create a working end-to-end prototype capable of:
 
 Nick, as architect, is responsible for Action and Sequence since they are core to the project. Marvin may assist with Sequence because he is learning SQLite in his database class. This is the bottleneck of the project; Action and Sequence need to be defined before we can start significant development on the other classes. 
 
-# **Sprint 2:**
+## Sprint 2:
 **Sprint 2 is split into two parts:**
 
 Part 1: the first half of the sprint (about 2 weeks). It covers the SQLite migration, the new learning and suggestion components, and the first round of testing.
 Part 2: the remaining functional requirements, learning architecture changes, and documentation.
 
-## **Part 1**
+### Part 1:
 | Member | Responsibility |
 | --- | --- |
 | Colin | Main, Controller, SequenceStore, and schema.sql |
@@ -74,7 +75,7 @@ Part 2: the remaining functional requirements, learning architecture changes, an
 ### Testing
 - Begin unit tests for PatternDetector, Sequence, and Action.
 
-## Part 2
+### Part 2
 
 **Goal:** Finish the remaining functional and non-functional requirements, update the learning architecture, and complete the project documentation.
 
@@ -90,5 +91,7 @@ FR8 Pre-execution Validation, FR9 Post-Approval Check, FR12 Hot Keys,
 | Tyrone | stop() functionality with a hotkey. FR8 Pre-execution Validation and FR9 Post-Approval Check. Based on how our requirements are worded, both are effectively post-approval checks. Before replayEngine.replay(...) in Controller, check whether the current window matches the expected window. If it does, continue normally. If not, give the user feedback and stop the replay. |
 | Marvin | Documentation. |
 | Madeline | FR2 Recording Controls, FR15 Settings, NFR1 Privacy and
+
+# Sprint Retrospectives:
 
 
