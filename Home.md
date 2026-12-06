@@ -10,6 +10,5 @@ Welcome to the KeyboardMouseRecognition wiki!
 | Ginnie Walton | GWalton2004 | Software Dev, Quality Assurance | **Sprint 1 Planning Presentation:** Talk about the requirements/functionalities<br>**Sprint 1:** PatternDetector<br>**Sprint 2:** SuggestionEngine, Final Documentation |
 
 # **How we used Generative AI:**
-Also, describe how your team used Generative AI for the project development: 
 Our team used generative AI for minor planning and quality assurance purposes. AI primarily helped identify small changes that needed to be made across different scripts and assisted with planning certain aspects of the project during the initial development stages.
 
