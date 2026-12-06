@@ -22,5 +22,16 @@ Sprint shows where the work was planned, based on our sprint plans.
 | FR12 | As a user with limited mobility, I want hotkeys to approve, dismiss, and stop automations, so I can control them without the mouse. | 2 | 3 | 2 (Part 2) | |
 | FR13 | As a user, I want the system to recognize when I start a known sequence and prefer the longest match, so suggestions are accurate. | 1 | 5 | 1–2 | |
 | FR14 | As a user, I want my past approvals and dismissals to shape future suggestions, so I see fewer prompts I don't want. | 2 | 5 | 2 | |
-| FR15 | As a user, I want a settings panel for options like repeat threshold and hotkeys, so I can tailor the tool to how I work. | 3 | 5 | 2 (Part 2) | |
+| FR15 | As a user, I want a settings panel for options like repeat threshold and hotkeys, so I can tailor the tool to how I work. | 3 | 5 | 2 (Part 2) | 
+
+
+***
+
+| ID | User Story | Priority | Points | Sprint | Status |
+| --- | --- | --- | --- | --- | --- |
+| NFR1 | As a user, I want my recorded data protected with a password-protected local database, so sensitive inputs stay private. | 2 | 5 | 2 (Part 2) | |
+| NFR2 | As a new user, I want the program to work right away without a demo, so I can start using it immediately. | 1 | 3 | 2 | |
+| NFR3 | As a developer or tester, I want each component to have a clear job and be testable, so problems are easy to find and fix. | 1 | 5 | 1, 2 (unit tests) | |
+| NFR4 | As a user, I want the program to run on Windows 11 (23H2) with standard keyboards, mice, multiple monitors, and everyday apps, so it works on my setup. | 2 | 3 | 2 | |
+| NFR5 | As a user, I want average CPU usage under 5%, so the tool doesn't slow my computer. | 3 | 3 | 2 | |
 
