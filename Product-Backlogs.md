@@ -32,8 +32,6 @@
 
 ## Code Reviews / Pull Requests
 
-Total: 29 PRs (25 merged, 3 closed without merging, 1 open).
-
 | PR | Title | Opened By | State |
 | --- | --- | --- | --- |
 | [#21](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/pull/21) | Add Action and ActionType | Wevday1 | Merged |
