@@ -23,8 +23,6 @@ Dec 2 | Project Wrap-Up Planning | 3 of 6 (Nick, Ginnie, Tyrone absent) | Remain
 - **Scrum posts (async):** before working, each member posted in our Discord `#scrum-chat` channel answering three questions: *What did you do yesterday? What will you do today? Is anything in your way?* The professor confirmed by email that scrum posts don't need to be daily, just a few per sprint.
 - **Team meetings (live):** planning meetings, a retrospective, and check-ins on Discord/Zoom. The scribe recorded them and shared notes afterward.
 
-Sprint planning meetings and retrospectives are summarized on the [[Sprint Plans & Retrospectives](https://claude.ai/chat/Sprint-Plans-&-Retrospectives)](Sprint-Plans-&-Retrospectives) page.
-
 ## Team meetings
 
 | Date | Meeting | Attendance | Key outcomes |
