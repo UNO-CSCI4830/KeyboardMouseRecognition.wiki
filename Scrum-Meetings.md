@@ -5,7 +5,7 @@
 <li><strong>Scrum posts (async):</strong> before working, each member posted in our Discord <code>#scrum-chat</code> channel answering three questions: <em>What did you do yesterday? What will you do today? Is anything in your way?</em>
 <li><strong>Team meetings (live):</strong> planning meetings, a retrospective, and check-ins on Discord/Zoom. The scribe recorded them and shared notes afterward.</li>
 </ul>
-<p>Sprint planning meetings and retrospectives are summarized on the <a href="https://claude.ai/chat/Sprint-Plans-&amp;-Retrospectives">Sprint Plans &amp; Retrospectives</a> page.</p>
+<p>Sprint planning meetings and retrospectives are summarized on the <a href="https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/wiki/Sprint-Plans-&-Retrospectives">Sprint Plans &amp; Retrospectives</a> page.</p>
 <h2>Team meetings</h2>
 
 Date | Meeting | Attendance | Key outcomes
