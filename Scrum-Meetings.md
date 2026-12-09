@@ -5,7 +5,7 @@
 <li><strong>Scrum posts (async):</strong> before working, each member posted in our Discord <code>#scrum-chat</code> channel answering three questions: <em>What did you do yesterday? What will you do today? Is anything in your way?</em> The professor confirmed by email that scrum posts don't need to be daily, just a few per sprint.</li>
 <li><strong>Team meetings (live):</strong> planning meetings, a retrospective, and check-ins on Discord/Zoom. The scribe recorded them and shared notes afterward.</li>
 </ul>
-<p>Sprint planning meetings and retrospectives are summarized on the <a href="https://claude.ai/chat/Sprint-Plans-&amp;-Retrospectives">Sprint Plans &amp; Retrospectives</a> page.</p>
+<p>Sprint planning meetings and retrospectives are summarized on the <a href="https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/wiki/Sprint-Plans-&amp;-Retrospectives">Sprint Plans &amp; Retrospectives</a> page.</p>
 <h2>Team meetings</h2>
 
 Date | Meeting | Attendance | Key outcomes
@@ -23,7 +23,7 @@ Dec 2 | Project Wrap-Up Planning | 3 of 6 (Nick, Ginnie, Tyrone absent) | Remain
 - **Scrum posts (async):** before working, each member posted in our Discord `#scrum-chat` channel answering three questions: *What did you do yesterday? What will you do today? Is anything in your way?* The professor confirmed by email that scrum posts don't need to be daily, just a few per sprint.
 - **Team meetings (live):** planning meetings, a retrospective, and check-ins on Discord/Zoom. The scribe recorded them and shared notes afterward.
 
-Sprint planning meetings and retrospectives are summarized on the [[Sprint Plans & Retrospectives](https://claude.ai/chat/Sprint-Plans-&-Retrospectives)](Sprint-Plans-&-Retrospectives) page.
+Sprint planning meetings and retrospectives are summarized on the [[Sprint Plans & Retrospectives](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/wiki/Sprint-Plans-&-Retrospectives)](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/wiki/Sprint-Plans-&-Retrospectives) page.
 
 ## Team meetings
 
