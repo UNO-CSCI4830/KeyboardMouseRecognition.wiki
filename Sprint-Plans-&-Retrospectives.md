@@ -94,4 +94,87 @@ FR8 Pre-execution Validation, FR9 Post-Approval Check, FR12 Hot Keys,
 
 # Sprint Retrospectives:
 
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h2>Retrospectives:</h2>
+<h3>Sprint 1 Retrospective (Oct 28, 2026)</h3>
+<p>Attendance: Colin, Nick, Ginnie, Madeline, Marvin (Tyrone absent). We followed the course slides on sprint retrospectives: what worked, what didn't, and what to start, stop and continue.</p>
+<p><strong>What worked</strong></p>
+<ul>
+<li>Splitting the work by file matched people's roles and availability.</li>
+<li>The file plan held. Colin split Main into Main (startup) and Controller, which kept the same design.</li>
+<li>Colin's early Main and Controller gave everyone the methods they needed, so the timeline mostly worked.</li>
+<li>Everything was finished and demoed.</li>
+</ul>
+<p><strong>What didn't work</strong></p>
+<ul>
+<li>Work bunched up on the last day, partly because the sprint start date and scope reached us late.</li>
+<li>The daily reviewer was sometimes also coding that day, which made one person a bottleneck.</li>
+<li>Not enough testing across files (for example, InputTracker had trouble with held Shift and the question mark).</li>
+<li>The demo used manually added sequences instead of a full record, store and compare run.</li>
+<li>One member pushed directly to main instead of opening a PR.</li>
+<li>Zoom's built-in recording lost the end of our video.</li>
+</ul>
 
+Start | Stop | Continue
+-- | -- | --
+Starting earlier in the sprint | Relying on Zoom's built-in recording | Splitting work by file and role
+Two designated code reviewers per day | One reviewer per day | Reviewing and merging through pull requests
+Testing more across files | Pushing straight to main | Meeting on Wednesdays
+Checking Canvas often |   |  
+Recording with OBS Studio as a backup |   |  
+
+</body></html><!--EndFragment-->
+</body>
+</html>## Retrospectives:
+
+### Sprint 1 Retrospective (Oct 28, 2026)
+
+Attendance: Colin, Nick, Ginnie, Madeline, Marvin (Tyrone absent). We followed the course slides on sprint retrospectives: what worked, what didn't, and what to start, stop and continue.
+
+**What worked**
+- Splitting the work by file matched people's roles and availability.
+- The file plan held. Colin split Main into Main (startup) and Controller, which kept the same design.
+- Colin's early Main and Controller gave everyone the methods they needed, so the timeline mostly worked.
+- Everything was finished and demoed.
+
+**What didn't work**
+- Work bunched up on the last day, partly because the sprint start date and scope reached us late.
+- The daily reviewer was sometimes also coding that day, which made one person a bottleneck.
+- Not enough testing across files (for example, InputTracker had trouble with held Shift and the question mark).
+- The demo used manually added sequences instead of a full record, store and compare run.
+- One member pushed directly to main instead of opening a PR.
+- Zoom's built-in recording lost the end of our video.
+
+| Start | Stop | Continue |
+|---|---|---|
+| Starting earlier in the sprint | Relying on Zoom's built-in recording | Splitting work by file and role |
+| Two designated code reviewers per day | One reviewer per day | Reviewing and merging through pull requests |
+| Testing more across files | Pushing straight to main | Meeting on Wednesdays |
+| Checking Canvas often | | |
+| Recording with OBS Studio as a backup | | |
+
+**Changes we made for Sprint 2:** two reviewers per day; a Discord `#pull-requests` channel where every PR is posted and reviewers are tagged; no direct pushes to main; OBS backup recording; storage moved to SQLite.
+
+### Sprint 2 Retrospective (Dec 2026)
+
+Compiled from the Nov 25 check-in, the Dec 2 wrap-up meeting, and team discussion during the final week.
+
+**What worked**
+- Keeping SequenceStore as the only file that runs SQL let everyone else use the database without knowing SQL.
+- Pull requests with review caught real problems before merging (for example, the missing SQLite driver and schema path in [[#35](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/pull/35)](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/pull/35)).
+- Splitting Sprint 2 into two parts with a written plan for each gave everyone a clear task.
+- Fast fixes under pressure: batching database saves cut learning time per input from about 140 ms to about 14 ms.
+
+**What didn't work**
+- PRs waited a long time for re-review, and some went through several rounds of new requested changes. The team asked for all requested changes in one review.
+- Fixes sometimes didn't reach main (a PR targeted a branch that didn't exist; the popup fix wasn't merged into main).
+- Schema changes broke old local databases until `automation.db` was deleted.
+- The Dec 2 meeting wasn't posted in announcements, and only half the team attended.
+- The scope was large for the time available, so replay speed settings were dropped.
+
+| Start | Stop | Continue |
+|---|---|---|
+| Putting all requested changes in one review | Leaving PRs waiting on re-review | Writing a sprint plan with an owner per file |
+| Posting every meeting in announcements with @everyone | Changing the database schema without a migration or reset step | Reviewing every change through pull requests |
+| Testing the full build on more than one machine | Merging fixes into side branches instead of main | Posting scrum updates in `#scrum-chat` |
