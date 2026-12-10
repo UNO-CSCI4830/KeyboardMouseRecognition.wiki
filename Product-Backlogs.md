@@ -76,3 +76,4 @@
 | [#60](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/pull/60) | add darkmode tray icon | MaddieMewmews | merged |
 | [#61](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/pull/61) | Codebase now supports being installed via .MSI | MaddieMewmews | merged |
 | [#62](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/pull/62) | Fix sequence matching for the typing speed and also click position | Wevday1 | Merged |
+| [#63](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/pull/63) | Settings hotkeys, Encryption Support, Basically *EVERYTHING* | MaddieMewmews | Merged |
