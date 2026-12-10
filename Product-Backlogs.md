@@ -24,8 +24,8 @@
 | NFR1 | As a user, I want my recorded data protected with a password-protected local database, so sensitive inputs stay private. | 2 | 5 | 2 (Part 2) | Not implemented: password-protected/encrypted database not found | [Issue #16](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/issues/16) |
 | NFR2 | As a new user, I want the program to work right away without a demo, so I can start using it immediately. | 1 | 3 | 2 | Partial: the app starts tracking, but onboarding and installation need work | [Issue #17](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/issues/17) |
 | NFR3 | As a developer or tester, I want each component to have a clear job and be testable, so problems are easy to find and fix. | 1 | 5 | 1, 2 (unit tests) | Implemented | [Issue #18](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/issues/18) |
-| NFR4 | As a user, I want the program to run on Windows 11 (23H2) with standard keyboards, mice, multiple monitors, and everyday apps, so it works on my setup. | 2 | 3 | 2 | Partial | [Issue #19](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/issues/19) |
-| NFR5 | As a user, I want average CPU usage under 5%, so the tool doesn't slow my computer. | 3 | 3 | 2 | Partial | [Issue #20](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/issues/20)|
+| NFR4 | As a user, I want the program to run on Windows 11 (23H2) with standard keyboards, mice, multiple monitors, and everyday apps, so it works on my setup. | 2 | 3 | 2 | Implemented| [Issue #19](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/issues/19) |
+| NFR5 | As a user, I want average CPU usage under 5%, so the tool doesn't slow my computer. | 3 | 3 | 2 | Implemented | [Issue #20](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/issues/20)|
 
 
 ***
@@ -67,12 +67,12 @@
 | [#51](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/pull/51) | Adding unit tests to test branch | Colphon | Merged |
 | [#52](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/pull/52) | merge into test branch | Colphon | Merged |
 | [#53](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/pull/53) | Marvin unittest merge into test branch. | Colphon | Merged |
-| [#54](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/pull/54) | Add very basic INSTALL.md documentation | MaddieMewmews | Open |
+| [#54](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/pull/54) | Add very basic INSTALL.md documentation | MaddieMewmews | merged |
 | [#55](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/pull/55) | Adding unit tests to default branch. | Colphon | Merged |
-| [#56](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/pull/56) | Add SRS and README | m-bakar-0 | Open |
+| [#56](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/pull/56) | Add SRS and README | m-bakar-0 | merged |
 | [#57](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/pull/57) | Finalize SettingsPage merge | MaddieMewmews | Merged |
 | [#58](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/pull/58) | Check active window before replay | tyronemjohnsonii | Merged |
 | [#59](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/pull/59) | Implemented listener to recognize hotkeys. | Colphon | Merged |
-| [#60](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/pull/60) | add darkmode tray icon | MaddieMewmews | Open |
-| [#61](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/pull/61) | Codebase now supports being installed via .MSI | MaddieMewmews | Open |
+| [#60](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/pull/60) | add darkmode tray icon | MaddieMewmews | merged |
+| [#61](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/pull/61) | Codebase now supports being installed via .MSI | MaddieMewmews | merged |
 | [#62](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/pull/62) | Fix sequence matching for the typing speed and also click position | Wevday1 | Merged |
