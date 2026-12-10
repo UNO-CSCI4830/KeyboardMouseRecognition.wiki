@@ -63,4 +63,16 @@
 | [#47](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/pull/47) | Added learning architecture to storage | Colphon | Merged |
 | [#48](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/pull/48) | SequenceLearner learns from input stream; add getRecentActions | Wevday1 | Merged |
 | [#49](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/pull/49) | Batch saves and WAL | Wevday1 | Merged |
-
+| [#50](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/pull/50) | Testing current tests for SequenceStore in branch with current code. | Colphon | Merged |
+| [#51](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/pull/51) | Adding unit tests to test branch | Colphon | Merged |
+| [#52](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/pull/52) | merge into test branch | Colphon | Merged |
+| [#53](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/pull/53) | Marvin unittest merge into test branch. | Colphon | Merged |
+| [#54](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/pull/54) | Add very basic INSTALL.md documentation | MaddieMewmews | Open |
+| [#55](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/pull/55) | Adding unit tests to default branch. | Colphon | Merged |
+| [#56](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/pull/56) | Add SRS and README | m-bakar-0 | Open |
+| [#57](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/pull/57) | Finalize SettingsPage merge | MaddieMewmews | Merged |
+| [#58](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/pull/58) | Check active window before replay | tyronemjohnsonii | Merged |
+| [#59](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/pull/59) | Implemented listener to recognize hotkeys. | Colphon | Merged |
+| [#60](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/pull/60) | add darkmode tray icon | MaddieMewmews | Open |
+| [#61](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/pull/61) | Codebase now supports being installed via .MSI | MaddieMewmews | Open |
+| [#62](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/pull/62) | Fix sequence matching for the typing speed and also click position | Wevday1 | Merged |
