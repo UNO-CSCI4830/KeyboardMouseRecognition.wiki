@@ -1,20 +1,20 @@
 | ID | User Story | Priority | Points | Sprint | Status | PR Links |
 | --- | --- | --- | --- | --- | --- | --- |
 | FR1 | As a user, I want my keyboard and mouse inputs recorded during work sessions, so the system can learn which tasks I repeat. | 1 | 5 | 1 | Implemented | [Issue #1](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/issues/1)|
-| FR2 | As a user, I want to toggle recording on and off, so I control when my actions are captured. | 1 | 3 | 2 (Part 2) | Partial: the recording toggle exists in code, but no user-facing control yet | [Issue #2](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/issues/2) |
+| FR2 | As a user, I want to toggle recording on and off, so I control when my actions are captured. | 1 | 3 | 2 (Part 2) | Implemented | [Issue #2](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/issues/2) |
 | FR3 | As a user, I want the system to analyze my stored actions for common workflows, so only worthwhile automations are suggested. | 1 | 8 | 2 | Implemented | [Issue #3](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/issues/3) |
 | FR4 | As a user, I want to see a visual description of the automation before it runs, so I know exactly what it will do. | 3 | 5 | 1–2 | Implemented | [Issue #4](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/issues/4)|
 | FR5 | As a user, I want my actions stored locally as sequences, so they can be analyzed later without leaving my computer. | 1 | 5 | 1 (in-memory), 2 (SQLite) | Implemented| [Issue #5](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/issues/5)|
 | FR6 | As a user, I want the system to detect multi-step sequences I repeat, even when my timing varies, so it can offer to automate them. | 1 | 8 | 1–2 | Implemented | [Issue #6](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/issues/6)|
 | FR7 | As a user, I want to approve or dismiss an automation suggestion without it taking focus from my application, so I can stay in my workflow. | 1 | 3 | 1, 2 (popup fix) | Implemented| [Issue #7](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/issues/7)|
-| FR8 | As a user, I want the system to check that the expected window is active before playback, so automation never runs in the wrong application. | 2 | 3 | 2 (Part 2) | Not implemented: window validation before playback not found | [Issue #8](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/issues/8) |
-| FR9 | As a user, I want the system to confirm the window is still active after I approve, so playback doesn't desynchronize. | 2 | 3 | 2 (Part 2) | Not implemented: post-approval window check not found | [Issue #9](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/issues/9) |
+| FR8 | As a user, I want the system to check that the expected window is active before playback, so automation never runs in the wrong application. | 2 | 3 | 2 (Part 2) | Implemented | [Issue #8](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/issues/8) |
+| FR9 | As a user, I want the system to confirm the window is still active after I approve, so playback doesn't desynchronize. | 2 | 3 | 2 (Part 2) | Implemented | [Issue #9](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/issues/9) |
 | FR10 | As a user with strain injuries or limited mobility, I want the remaining recorded actions performed for me after I approve, so I can avoid repetitive input. | 1 | 5 | 1, 2 (stop) | Implemented | [Issue #10](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/issues/10) |
-| FR11 | As a user, I want the system to track which window my actions belong to, so recorded workflows are tied to the right application. | 2 | 5 | 2 | Implemented on Windows | [Issue #11](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/issues/11) |
-| FR12 | As a user with limited mobility, I want hotkeys to approve, dismiss, and stop automations, so I can control them without the mouse. | 2 | 3 | 2 (Part 2) | Not implemented: approve/dismiss/stop hotkeys not found | [Issue #12](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/issues/12) |
+| FR11 | As a user, I want the system to track which window my actions belong to, so recorded workflows are tied to the right application. | 2 | 5 | 2 | Implemented | [Issue #11](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/issues/11) |
+| FR12 | As a user with limited mobility, I want hotkeys to approve, dismiss, and stop automations, so I can control them without the mouse. | 2 | 3 | 2 (Part 2) |Implemented | [Issue #12](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/issues/12) |
 | FR13 | As a user, I want the system to recognize when I start a known sequence and prefer the longest match, so suggestions are accurate. | 1 | 5 | 1–2 | Implemented | [Issue #13](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/issues/13)|
 | FR14 | As a user, I want my past approvals and dismissals to shape future suggestions, so I see fewer prompts I don't want. | 2 | 5 | 2 | Implemented  | [Issue #14](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/issues/14) |
-| FR15 | As a user, I want a settings panel for options like repeat threshold and hotkeys, so I can tailor the tool to how I work. | 3 | 5 | 2 (Part 2) | Not implemented on `main`: related PR is still open | [Issue #15](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/issues/15)|
+| FR15 | As a user, I want a settings panel for options like repeat threshold and hotkeys, so I can tailor the tool to how I work. | 3 | 5 | 2 (Part 2) | Partial — Settings includes threshold controls, but hotkeys aren’t configurable | [Issue #15](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/issues/15)|
 
 
 ***
@@ -23,9 +23,9 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | NFR1 | As a user, I want my recorded data protected with a password-protected local database, so sensitive inputs stay private. | 2 | 5 | 2 (Part 2) | Not implemented: password-protected/encrypted database not found | [Issue #16](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/issues/16) |
 | NFR2 | As a new user, I want the program to work right away without a demo, so I can start using it immediately. | 1 | 3 | 2 | Partial: the app starts tracking, but onboarding and installation need work | [Issue #17](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/issues/17) |
-| NFR3 | As a developer or tester, I want each component to have a clear job and be testable, so problems are easy to find and fix. | 1 | 5 | 1, 2 (unit tests) | Blocked: tests exist but currently fail to compile against the source | [Issue #18](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/issues/18) |
-| NFR4 | As a user, I want the program to run on Windows 11 (23H2) with standard keyboards, mice, multiple monitors, and everyday apps, so it works on my setup. | 2 | 3 | 2 | Needs validation: test on the specified Windows 11 setup | [Issue #19](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/issues/19) |
-| NFR5 | As a user, I want average CPU usage under 5%, so the tool doesn't slow my computer. | 3 | 3 | 2 | Needs measurement: record CPU usage and verify the <5% target | [Issue #20](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/issues/20)|
+| NFR3 | As a developer or tester, I want each component to have a clear job and be testable, so problems are easy to find and fix. | 1 | 5 | 1, 2 (unit tests) | Implemented | [Issue #18](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/issues/18) |
+| NFR4 | As a user, I want the program to run on Windows 11 (23H2) with standard keyboards, mice, multiple monitors, and everyday apps, so it works on my setup. | 2 | 3 | 2 | Partial | [Issue #19](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/issues/19) |
+| NFR5 | As a user, I want average CPU usage under 5%, so the tool doesn't slow my computer. | 3 | 3 | 2 | Partial | [Issue #20](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/issues/20)|
 
 
 ***
@@ -63,3 +63,4 @@
 | [#47](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/pull/47) | Added learning architecture to storage | Colphon | Merged |
 | [#48](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/pull/48) | SequenceLearner learns from input stream; add getRecentActions | Wevday1 | Merged |
 | [#49](https://github.com/UNO-CSCI4830/KeyboardMouseRecognition/pull/49) | Batch saves and WAL | Wevday1 | Merged |
+
